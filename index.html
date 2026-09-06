@@ -98,27 +98,27 @@
   /* 티저: OBB(1.87:1) | 3DGS(1:1) | mesh(1:1) — 열 폭을 비율로 잡아 높이를 맞춤 */
   .teaser {
     display: grid;
-    grid-template-columns: 1.867fr 0.909fr 0.929fr;
+    grid-template-columns: minmax(0,1.964fr) minmax(0,0.909fr) minmax(0,0.929fr);
     gap: 0.8rem;
   }
   /* 최적화: opt0 | opt1 | 결과, 셋 다 1:1 */
   .opt {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.8rem;
     margin-bottom: 1rem;
   }
   /* 실제 물체: 입력(1:1) | 입력(1:1) | 세로 영상(3:4) */
   .real {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.8rem;
     margin-bottom: 1.6rem;
     align-items: start;
   }
+  .teaser > *, .opt > *, .real > * { min-width: 0; }
   .head div { font-size: 1.15rem; color: var(--muted); text-align: center; }
   .head { margin-top: 0.5rem; margin-bottom: 1.8rem; align-items: start; line-height: 1.2; }
-  @media (max-width: 640px) { .teaser, .opt, .real { grid-template-columns: 1fr; } }
   /* 인터랙티브 슬라이더 */
   .scrub { width: 100%; margin-top: 0.5rem; accent-color: #222; }
   .note {
@@ -193,7 +193,7 @@
   <!-- 티저: teaser_OBB.png | teaser_3dgs.mp4 | teaser_mesh.mp4 -->
   <figure>
     <div class="teaser">
-      <div class="imgbox" style="aspect-ratio: 1600 / 857;"><span class="hint">teaser_OBB.png</span><img src="teaser_OBB.png" alt="Oriented bounding boxes provide structure; 3D Gaussians provide geometry" onerror="this.remove()"></div>
+      <div class="imgbox" style="aspect-ratio: 1400 / 713;"><span class="hint">teaser_OBB.png</span><img src="teaser_OBB.png" alt="Oriented bounding boxes provide structure; 3D Gaussians provide geometry" onerror="this.remove()"></div>
       <div class="imgbox" style="aspect-ratio: 640 / 704;"><span class="hint">teaser_3dgs.mp4</span><video src="teaser_3dgs.mp4" autoplay muted loop playsinline onerror="this.remove()"></video></div>
       <div class="imgbox" style="aspect-ratio: 416 / 448;"><span class="hint">teaser_mesh.mp4</span><video src="teaser_mesh.mp4" autoplay muted loop playsinline onerror="this.remove()"></video></div>
     </div>
