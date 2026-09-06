@@ -2,9 +2,9 @@
 
 **ECCV 2026**
 
-[Paper (arXiv)](https://arxiv.org/abs/2607.26889)  
+[Project Page](https://waldstein94.github.io/StructureGS/) · [Paper (arXiv)](https://arxiv.org/abs/2607.26889)
 
 Gahye Lee, Gyoonseo Kim, Wonjong Jang, Jooeun Son, Seungyong Lee  
 POSTECH
 
-Code and project page will be released soon.
+Code will be released soon.
